@@ -45,12 +45,21 @@ def merge_sort(numbers):
 def plot_list(numbers, title):
 
     """
-    Plot the values of a list.
+    Plot the values of a list using a bar chart.
+    A bar chart is suitable because the list contains
+    discrete values and not a continuous time series.
     """
 
     x_values = range(len(numbers))
-    plt.plot(x_values, numbers)
+
+    plt.figure()
+    plt.bar(x_values, numbers)
+
     plt.title(title)
+    plt.xlabel("Index")
+    plt.ylabel("Value")
+
+    plt.tight_layout()
     plt.show()
 
 if __name__ == "__main__":
